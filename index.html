@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recetario</title>
+    <!-- -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!--  -->
+    <script src="https://cdn.tailwindcss.com"></script>
+   <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+<div class="container">
+    <h1 class="text-4xl font-bold text-gray-800 text-center mb-8">
+        Mi Recetario
+    </h1>
+
+    <!-- Contenedor -->
+    <div id="main-content">
+        <!-- Lista de mis recetas -->
+        <div id="recipe-list" class="grid gap-6 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+            <!-- espacio para las tarjetas de cada recetas- JavaScript -->
+        </div>
+
+        <!-- Detalles de cada receta,.... -->
+        <div id="recipe-details" class="hidden">
+            <button id="back-button" class="text-blue-600 hover:text-blue-800 font-semibold mb-4">
+                ← Volver al recetas
+            </button>
+            <div id="details-content" class="bg-gray-100 rounded-lg p-8 shadow-md">
+                <!-- aquí muestra el contenido de la receta seleccionada -->
+            </div>
+        </div>
+    </div>
+</div>
+
+
+ <script src="script.js">
+    
+ </script>
+</body>
+</html>
